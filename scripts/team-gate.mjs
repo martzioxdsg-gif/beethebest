@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 const members = JSON.parse(fs.readFileSync(new URL('../references/team.json', import.meta.url))).map(r=>r.key);
-const mandatory = {saas:['data','security','accessibility','product','release'],web:['product','accessibility','release'],branding:['identity','rights'],portfolio:['product','identity','accessibility','rights']};
+const mandatory = {saas:['data','security','accessibility','product','rights','release'],web:['product','accessibility','rights','release'],branding:['identity','rights'],portfolio:['product','identity','accessibility','rights']};
 try {
   const file=path.resolve(process.argv[2]);
   const review=JSON.parse(fs.readFileSync(file,'utf8'));

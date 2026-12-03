@@ -70,6 +70,20 @@
         "evidence": "team-evidence.md"
       },
       "findings": []
+    },
+    {
+      "id": "rights",
+      "scope": "release/asset-inventory",
+      "owner": "sigill",
+      "gate": "rights",
+      "version": "demo-1",
+      "review": {
+        "by": "relei",
+        "version": "demo-1",
+        "status": "PASS",
+        "evidence": "team-evidence.md"
+      },
+      "findings": []
     }
   ]
 }
