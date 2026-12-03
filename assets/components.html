@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>beethebest component references</title>
+<link rel="stylesheet" href="presets.css">
+<style>
+body { background:var(--surface); color:var(--ink); margin:clamp(1rem,5vw,4rem); font:1rem/1.5 system-ui; }
+button { min-block-size:44px; padding:.5rem 1rem; border:1px solid var(--line); background:var(--accent); color:var(--on-accent); font:inherit; transition:transform 150ms var(--enter); }
+button:active { transform:scale(.97); transition-duration:0ms; }
+:focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+dialog { max-inline-size:min(28rem, calc(100vw - 3rem)); padding:1.5rem; border:1px solid var(--line); color:var(--ink); background:var(--surface); }
+dialog::backdrop { background:#0008; }
+@media (prefers-reduced-motion: reduce) {
+  button { transition:none; }
+  button:active { transform:none; }
+}
+</style>
+<main>
+<h1>Component references</h1>
+<button type="button" id="trigger">Open export details</button>
+<dialog id="details" aria-labelledby="dialog-title">
+  <h2 id="dialog-title">Export details</h2>
+  <p>Exports use CSV with UTF-8 encoding.</p>
+  <form method="dialog"><button autofocus>Close</button></form>
+</dialog>
+</main>
+<script>
+const trigger = document.querySelector('#trigger');
+const dialog = document.querySelector('#details');
+trigger.addEventListener('click', () => dialog.showModal());
+dialog.addEventListener('close', () => trigger.focus());
+</script>
+</html>

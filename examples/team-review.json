@@ -1,0 +1,75 @@
+{
+  "type": "saas",
+  "artifacts": [
+    {
+      "id": "data",
+      "scope": "contracts/metrics",
+      "owner": "sigma",
+      "gate": "data",
+      "version": "demo-1",
+      "review": {
+        "by": "ordin",
+        "version": "demo-1",
+        "status": "PASS",
+        "evidence": "team-evidence.md"
+      },
+      "findings": []
+    },
+    {
+      "id": "security",
+      "scope": "app/permissions",
+      "owner": "port",
+      "gate": "security",
+      "version": "demo-1",
+      "review": {
+        "by": "egida",
+        "version": "demo-1",
+        "status": "PASS",
+        "evidence": "team-evidence.md"
+      },
+      "findings": []
+    },
+    {
+      "id": "accessibility",
+      "scope": "app/components",
+      "owner": "stezhok",
+      "gate": "accessibility",
+      "version": "demo-1",
+      "review": {
+        "by": "irida",
+        "version": "demo-1",
+        "status": "PASS",
+        "evidence": "team-evidence.md"
+      },
+      "findings": []
+    },
+    {
+      "id": "product",
+      "scope": "app/routes",
+      "owner": "tropa",
+      "gate": "product",
+      "version": "demo-1",
+      "review": {
+        "by": "prizma",
+        "version": "demo-1",
+        "status": "PASS",
+        "evidence": "team-evidence.md"
+      },
+      "findings": []
+    },
+    {
+      "id": "release",
+      "scope": "deploy",
+      "owner": "stapel",
+      "gate": "release",
+      "version": "demo-1",
+      "review": {
+        "by": "relei",
+        "version": "demo-1",
+        "status": "PASS",
+        "evidence": "team-evidence.md"
+      },
+      "findings": []
+    }
+  ]
+}

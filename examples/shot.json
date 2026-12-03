@@ -1,0 +1,7 @@
+{
+  "provider": "higgsfield",
+  "image_url": "https://example.com/approved-first-frame.png",
+  "prompt": "A calm male bee master in square glasses and an indigo work jacket closes his notebook. Keep the glasses, wings, jacket and subject scale stable. Locked camera, soft light, five seconds.",
+  "duration": 5,
+  "sound": "off"
+}

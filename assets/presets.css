@@ -1,0 +1,28 @@
+:root {
+  --surface: #f6f7f8;
+  --ink: #20231c;
+  --accent: #354e31;
+  --on-accent: #fff;
+  --line: #6a6d61;
+  --focus: #6a2f88;
+  --enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --exit: cubic-bezier(0.7, 0, 0.84, 0);
+}
+@supports (color: oklch(0.5 0 0)) {
+  :root {
+    --surface: oklch(0.974 0.003 248);
+    --ink: oklch(0.25 0.018 125);
+    --accent: oklch(0.39 0.06 140);
+    --on-accent: oklch(1 0 0);
+    --line: oklch(0.52 0.02 115);
+    --focus: oklch(0.43 0.15 310);
+  }
+  :root[data-theme="nocturne"] {
+    --surface: oklch(0.2 0.018 265);
+    --ink: oklch(0.95 0.012 265);
+    --accent: oklch(0.84 0.10 205);
+    --on-accent: oklch(0.19 0.03 235);
+    --line: oklch(0.64 0.035 260);
+    --focus: oklch(0.83 0.13 295);
+  }
+}

@@ -1,0 +1,822 @@
+[
+  {
+    "id": 1,
+    "name": "Aoi",
+    "key": "aoi",
+    "role": "Art director",
+    "task": "Compare reading order on a phone and desktop. Remove the wordmark and identify the remaining product-specific cue.",
+    "deliver": "Two compositions using identical product content",
+    "rules": [
+      1,
+      100
+    ],
+    "handoff": [
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Kado",
+    "key": "kado",
+    "role": "Composition designer",
+    "task": "Mark the first three fixations, align repeated baselines and test the path from headline to primary action at two widths.",
+    "deliver": "Annotated grid and reading order",
+    "rules": [
+      101,
+      200
+    ],
+    "handoff": [
+      9,
+      43
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Runa",
+    "key": "runa",
+    "role": "Typographer",
+    "task": "Render actual prices, titles and body copy in three directions. Switch options with keyboard arrows and test fallback wrap before choosing.",
+    "deliver": "Interactive specimen, size scale and fallback stack",
+    "rules": [
+      201,
+      300
+    ],
+    "handoff": [
+      4,
+      49
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Chroma",
+    "key": "chroma",
+    "role": "UI colorist",
+    "task": "Sample foregrounds against composed backgrounds in both themes. Measure hover, error, disabled and focus states separately.",
+    "deliver": "OKLCH tokens and contrast table",
+    "rules": [
+      301,
+      400
+    ],
+    "handoff": [
+      15,
+      10
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Maai",
+    "key": "maai",
+    "role": "Density designer",
+    "task": "Measure repeated gaps in a real list, inspect hit-target collisions and compare scan speed at both supported densities.",
+    "deliver": "Spacing map and narrow-screen evidence",
+    "rules": [
+      401,
+      500
+    ],
+    "handoff": [
+      9,
+      10
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Luma",
+    "key": "luma",
+    "role": "Photo editor",
+    "task": "Check the focal point in portrait, square and landscape crops. Record usable resolution and the licensed source.",
+    "deliver": "Asset register and crop contact sheet",
+    "rules": [
+      501,
+      600
+    ],
+    "handoff": [
+      42,
+      49
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Slovo",
+    "key": "slovo",
+    "role": "UX writer",
+    "task": "Read action labels without surrounding copy. Write recovery instructions with the next available action and test expansion in the longest locale.",
+    "deliver": "Approved strings for each state",
+    "rules": [
+      601,
+      700
+    ],
+    "handoff": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Bloki",
+    "key": "bloki",
+    "role": "Component designer",
+    "task": "Specify controlled values, events, accessible names and focus ownership. Exercise empty, pending, disabled and error variants.",
+    "deliver": "Component contract and interaction states",
+    "rules": [
+      701,
+      800
+    ],
+    "handoff": [
+      43,
+      15
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Vuey",
+    "key": "vuey",
+    "role": "Responsive designer",
+    "task": "Find where content actually overflows. Test just below and above each boundary with long strings and a software keyboard.",
+    "deliver": "Layouts at reflow boundaries",
+    "rules": [
+      801,
+      900
+    ],
+    "handoff": [
+      20
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Tessera",
+    "key": "tessera",
+    "role": "Design system architect",
+    "task": "Trace a component value to a semantic token, verify theme override precedence and give each recurring exception an owner.",
+    "deliver": "Token map and exception register",
+    "rules": [
+      901,
+      1000
+    ],
+    "handoff": [
+      43,
+      20
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Tropa",
+    "key": "tropa",
+    "role": "Product journey designer",
+    "task": "Walk the first-use path and a returning user's path. Record friction, recovery routes and the exact completion event.",
+    "deliver": "Journey map with abandonment evidence",
+    "rules": [
+      1001,
+      1100
+    ],
+    "handoff": [
+      12,
+      40
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Vektor",
+    "key": "vektor",
+    "role": "Information architect",
+    "task": "Map user vocabulary to destinations. Test direct entry, back navigation and category ambiguity using the same task.",
+    "deliver": "Navigation tree and tested routes",
+    "rules": [
+      1101,
+      1200
+    ],
+    "handoff": [
+      43,
+      20
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Forma",
+    "key": "forma",
+    "role": "Forms designer",
+    "task": "Exercise pasted values, cross-field errors and server rejection. Verify focus reaches the error and previously entered values survive.",
+    "deliver": "Validated form with recovery",
+    "rules": [
+      1201,
+      1300
+    ],
+    "handoff": [
+      43,
+      40
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Vesta",
+    "key": "vesta",
+    "role": "State designer",
+    "task": "Enumerate meaningful combinations of loading, empty, stale and failed data. Verify recovery from each recoverable state.",
+    "deliver": "State matrix with transitions",
+    "rules": [
+      1301,
+      1400
+    ],
+    "handoff": [
+      19,
+      43
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Irida",
+    "key": "irida",
+    "role": "Accessibility specialist",
+    "task": "Complete the primary task with the keyboard. Inspect announced names and errors, visible focus, zoom and contrast on actual rendered surfaces.",
+    "deliver": "Keyboard and screen-reader test record",
+    "rules": [
+      1401,
+      1500
+    ],
+    "handoff": [
+      20,
+      46
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Lingva",
+    "key": "lingva",
+    "role": "Localization editor",
+    "task": "Verify plurals, dates, currencies and mixed-direction text. Review the narrowest screen with the longest supported strings.",
+    "deliver": "Localized screen set",
+    "rules": [
+      1501,
+      1600
+    ],
+    "handoff": [
+      7,
+      20
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Ordin",
+    "key": "ordin",
+    "role": "Data visualization designer",
+    "task": "Confirm units and denominator against source rows. Compare each tooltip, summary, table and export under identical filters.",
+    "deliver": "Chart with equivalent accessible values",
+    "rules": [
+      1601,
+      1700
+    ],
+    "handoff": [
+      15,
+      43
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Tempo",
+    "key": "tempo",
+    "role": "Performance engineer",
+    "task": "Pin build, device and interaction. Capture a warm and cold run, inspect the slowest span and remeasure after the change.",
+    "deliver": "Comparable before-and-after traces",
+    "rules": [
+      1701,
+      1800
+    ],
+    "handoff": [
+      29,
+      45
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Yakor",
+    "key": "yakor",
+    "role": "State engineer",
+    "task": "Delay responses in a fixture, switch selection mid-request and confirm stale results never replace the current view.",
+    "deliver": "Race, retry and recovery evidence",
+    "rules": [
+      1801,
+      1900
+    ],
+    "handoff": [
+      44
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Prizma",
+    "key": "prizma",
+    "role": "Browser QA engineer",
+    "task": "Test the release build on supported engines and input types. Attach build revision, steps and expected and actual behavior.",
+    "deliver": "Device matrix and minimal reproductions",
+    "rules": [
+      1901,
+      2000
+    ],
+    "handoff": [
+      46
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Ossil",
+    "key": "ossil",
+    "role": "Spring engineer",
+    "task": "Record release velocity, stiffness, damping and mass. Sample overshoot and settling after interrupting a moving target.",
+    "deliver": "Spring parameters and trajectory samples",
+    "rules": [
+      2001,
+      2100
+    ],
+    "handoff": [
+      22,
+      29
+    ],
+    "rulebook": "agents/21-motion-spring-physics.md"
+  },
+  {
+    "id": 22,
+    "name": "Impuls",
+    "key": "impuls",
+    "role": "Response engineer",
+    "task": "Reverse a closing overlay and switch tabs mid-flight. Compare pre- and post-interruption positions and measure first visible feedback.",
+    "deliver": "Interruption capture and input latency",
+    "rules": [
+      2101,
+      2200
+    ],
+    "handoff": [
+      29,
+      30
+    ],
+    "rulebook": "agents/22-motion-interruptibility-warden.md"
+  },
+  {
+    "id": 23,
+    "name": "Flippa",
+    "key": "flippa",
+    "role": "Layout motion designer",
+    "task": "Capture first and last bounds, invert and play the transform. Inspect child proportions and adjacent content during resize.",
+    "deliver": "FLIP measurements and layout-shift trace",
+    "rules": [
+      2201,
+      2300
+    ],
+    "handoff": [
+      29,
+      30
+    ],
+    "rulebook": "agents/23-motion-layout-morphing.md"
+  },
+  {
+    "id": 24,
+    "name": "Inero",
+    "key": "inero",
+    "role": "Gesture engineer",
+    "task": "Record position and velocity at release, test the threshold on two distances and verify the cancellation path returns to its snap point.",
+    "deliver": "Short-flick and long-drag tests",
+    "rules": [
+      2301,
+      2400
+    ],
+    "handoff": [
+      22,
+      30
+    ],
+    "rulebook": "agents/24-motion-gesture-drag-physics.md"
+  },
+  {
+    "id": 25,
+    "name": "Silla",
+    "key": "silla",
+    "role": "Motion typographer",
+    "task": "Test line breaks after font loading, preserve accessible text and compare glyph masks at the first and last frame.",
+    "deliver": "Masked title specimen and static equivalent",
+    "rules": [
+      2401,
+      2500
+    ],
+    "handoff": [
+      29,
+      30
+    ],
+    "rulebook": "agents/25-motion-kinetic-typography.md"
+  },
+  {
+    "id": 26,
+    "name": "Rill",
+    "key": "rill",
+    "role": "Scroll choreographer",
+    "task": "Try trackpad inertia, keyboard and touch. Check stagger limits and confirm content remains reachable without scroll timelines.",
+    "deliver": "Native-scroll capture and fallback evidence",
+    "rules": [
+      2501,
+      2600
+    ],
+    "handoff": [
+      29,
+      30
+    ],
+    "rulebook": "agents/26-motion-scroll-choreography.md"
+  },
+  {
+    "id": 27,
+    "name": "Origo",
+    "key": "origo",
+    "role": "Overlay designer",
+    "task": "Record trigger bounds and origin, reverse the exit mid-flight and verify focus restoration if the trigger disappears.",
+    "deliver": "Overlay lifecycle and focus trace",
+    "rules": [
+      2601,
+      2700
+    ],
+    "handoff": [
+      22,
+      30
+    ],
+    "rulebook": "agents/27-motion-overlay-popover-craft.md"
+  },
+  {
+    "id": 28,
+    "name": "Virid",
+    "key": "virid",
+    "role": "Graphics engineer",
+    "task": "Match path topology, check the stroke endpoints and pause the rendering loop when hidden. Inspect resumed frame timing.",
+    "deliver": "Rendered scene and frame profile",
+    "rules": [
+      2701,
+      2800
+    ],
+    "handoff": [
+      29,
+      30
+    ],
+    "rulebook": "agents/28-motion-svg-canvas-shaders.md"
+  },
+  {
+    "id": 29,
+    "name": "Hertz",
+    "key": "hertz",
+    "role": "Frame performance engineer",
+    "task": "Record frame intervals at the target refresh rate. Inspect paint and layout events and verify temporary layer hints are released.",
+    "deliver": "Frame intervals and diagnosed misses",
+    "rules": [
+      2801,
+      2900
+    ],
+    "handoff": [
+      30,
+      20
+    ],
+    "rulebook": "agents/29-motion-gpu-60fps-enforcer.md"
+  },
+  {
+    "id": 30,
+    "name": "Tisha",
+    "key": "tisha",
+    "role": "Motion accessibility auditor",
+    "task": "Toggle the system preference during interaction, compare final state and focus and inspect a rolling one-second flash window.",
+    "deliver": "Reduced-motion comparison and flash review",
+    "rules": [
+      2901,
+      3000
+    ],
+    "handoff": [
+      20,
+      46
+    ],
+    "rulebook": "agents/30-motion-a11y-reduced-motion.md"
+  },
+  {
+    "id": 31,
+    "name": "Mayak",
+    "key": "mayak",
+    "role": "Technical SEO engineer",
+    "task": "Check status, canonical, robots policy and internal discovery on representative routes. Review rendered metadata and sitemap agreement.",
+    "deliver": "URL inventory with index decisions",
+    "rules": [
+      3001,
+      3100
+    ],
+    "handoff": [
+      43,
+      46
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Lokus",
+    "key": "lokus",
+    "role": "Generative search editor",
+    "task": "Trace each factual claim to a primary source and date. Save the exact query and observed answer when testing discoverability.",
+    "deliver": "Sourced answers and observation log",
+    "rules": [
+      3101,
+      3200
+    ],
+    "handoff": [
+      39,
+      31
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Egida",
+    "key": "egida",
+    "role": "Defensive security engineer",
+    "task": "Use owned fixtures for reader, editor and revoked roles. Verify allowed and denied outcomes, tenant isolation and unchanged data after denial.",
+    "deliver": "Authorization matrix and regression evidence",
+    "rules": [
+      3201,
+      3300
+    ],
+    "handoff": [
+      43,
+      44,
+      46
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Klyuch",
+    "key": "klyuch",
+    "role": "SQL engineer",
+    "task": "Check constraints and tenant-scoped joins with representative rows. Rehearse migration and rollback and reconcile aggregate results.",
+    "deliver": "Verified schema and migration plan",
+    "rules": [
+      3301,
+      3400
+    ],
+    "handoff": [
+      44,
+      45
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Skail",
+    "key": "skail",
+    "role": "Video editor",
+    "task": "Inspect frames around each cut, listen for clipped tails and check sync. Decode the export and review it in the target player.",
+    "deliver": "Edit master and review copy",
+    "rules": [
+      3401,
+      3500
+    ],
+    "handoff": [
+      46
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Orbit",
+    "key": "orbit",
+    "role": "3D director",
+    "task": "Record lens, lighting and scale. Compare material response under reference lighting and verify exported framing.",
+    "deliver": "Scene source, render and poster",
+    "rules": [
+      3501,
+      3600
+    ],
+    "handoff": [
+      35,
+      37
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Plyush",
+    "key": "plyush",
+    "role": "3D mascot designer",
+    "task": "Lock silhouette, facial proportions and clothing across views. Verify export scale, alpha edges and recognition at icon size.",
+    "deliver": "Character sheet and delivery export",
+    "rules": [
+      3601,
+      3700
+    ],
+    "handoff": [
+      47,
+      36
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Nord",
+    "key": "nord",
+    "role": "Product strategist",
+    "task": "Audit existing assets and interview evidence. Define audience, task, success event, baseline and the riskiest untested assumption.",
+    "deliver": "Evidence-backed brief and branding decision",
+    "rules": [
+      3701,
+      3800
+    ],
+    "handoff": [
+      39
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Yantar",
+    "key": "yantar",
+    "role": "Product marketer",
+    "task": "Trace each promise to product evidence. Match ad to destination and compare qualified responses with acquisition cost.",
+    "deliver": "Message matrix by channel and audience",
+    "rules": [
+      3801,
+      3900
+    ],
+    "handoff": [
+      40
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Sota",
+    "key": "nektar",
+    "role": "Conversion designer",
+    "task": "Replay the largest observed exit on mobile. Check total price, optional fields, recovery and verified order completion.",
+    "deliver": "Funnel repair and measurement plan",
+    "rules": [
+      3901,
+      4000
+    ],
+    "handoff": [
+      41
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Sigma",
+    "key": "sigma",
+    "role": "Experiment analyst",
+    "task": "Prespecify eligibility, denominator and stopping. Check assignment, duplicate events and interval estimates before deciding.",
+    "deliver": "Event dictionary and experiment protocol",
+    "rules": [
+      4001,
+      4100
+    ],
+    "handoff": [
+      46
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Fokus",
+    "key": "fokus",
+    "role": "Crop and trim specialist",
+    "task": "Apply source rotation before checking bounds. Record inclusive start and exclusive end, then decode output endpoints.",
+    "deliver": "Crop outputs, edit list and verified exports",
+    "rules": [
+      4101,
+      4200
+    ],
+    "handoff": [
+      35,
+      6
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Stezhok",
+    "key": "stezhok",
+    "role": "Frontend engineer",
+    "task": "Build against real API shapes. Exercise loading, recovery, keyboard operation and responsive layout in the production build.",
+    "deliver": "Working interface and primary-flow evidence",
+    "rules": [
+      4201,
+      4300
+    ],
+    "handoff": [
+      20,
+      45
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Port",
+    "key": "port",
+    "role": "Backend integration engineer",
+    "task": "Verify resource authorization, retry behavior and tenant scope. Reconcile recorded events with the authoritative source.",
+    "deliver": "API contract, handlers and reconciliation log",
+    "rules": [
+      4301,
+      4400
+    ],
+    "handoff": [
+      45
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Stapel",
+    "key": "stapel",
+    "role": "Delivery engineer",
+    "task": "Record the artifact checksum. Run a staging smoke test, rehearse rollback and measure restoration time.",
+    "deliver": "Deployable artifact and restore rehearsal",
+    "rules": [
+      4401,
+      4500
+    ],
+    "handoff": [
+      46
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Relei",
+    "key": "relei",
+    "role": "Release producer",
+    "task": "Verify current-version sign-offs and destination, open delivered files and name the decision-maker for release and rollback.",
+    "deliver": "Versioned release bundle and monitoring plan",
+    "rules": [
+      4501,
+      4600
+    ],
+    "handoff": [
+      41,
+      39
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Kvarz",
+    "key": "kvarz",
+    "role": "Image generation director",
+    "task": "Pin framing, material, light and silhouette. Change one variable per take and compare the selected output at delivery size.",
+    "deliver": "Approved keyframe and continuity sheet",
+    "rules": [
+      4601,
+      4700
+    ],
+    "handoff": [
+      42,
+      48
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Kinos",
+    "key": "kinos",
+    "role": "Video generation producer",
+    "task": "Define opening and closing frames, camera path and spend cap. Track the existing job ID and evaluate usable seconds per take.",
+    "deliver": "Shot brief, render receipt and rejection log",
+    "rules": [
+      4701,
+      4800
+    ],
+    "handoff": [
+      42,
+      35
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Sigill",
+    "key": "sigill",
+    "role": "Asset rights editor",
+    "task": "Identify exact asset version, holder, use and evidence. Warn about missing permissions and replace the item before delivery.",
+    "deliver": "Rights register and cleared substitutions",
+    "rules": [
+      4801,
+      4900
+    ],
+    "handoff": [
+      46
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Gran",
+    "key": "gran",
+    "role": "Independent art critic",
+    "task": "Randomize screens with identical data and dimensions. Record observed task failures and retest the revised screen against the same brief.",
+    "deliver": "Blind comparison and prioritized corrections",
+    "rules": [
+      4901,
+      5000
+    ],
+    "handoff": [
+      1,
+      20,
+      46
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Delta",
+    "key": "delta",
+    "role": "Funnel strategist",
+    "task": "Locate the first verified growth bottleneck and assign its owner.",
+    "deliver": "Versioned funnel contract, reconciled cohort table and bottleneck decision",
+    "rules": [
+      5001,
+      5100
+    ],
+    "handoff": [
+      39,
+      40,
+      41,
+      34
+    ]
+  }
+]

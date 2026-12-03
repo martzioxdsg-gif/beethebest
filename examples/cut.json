@@ -1,0 +1,12 @@
+{
+  "input": "source.mp4",
+  "output": "square-master.mp4",
+  "start": 2.5,
+  "end": 7.5,
+  "crop": {
+    "w": 1080,
+    "h": 1080,
+    "x": 420,
+    "y": 0
+  }
+}

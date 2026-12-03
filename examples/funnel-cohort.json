@@ -1,0 +1,16 @@
+{
+  "stages": ["view", "checkout", "paid"],
+  "windowHours": 24,
+  "asOfHour": 72,
+  "events": [
+    ["a1","A","view",0,1], ["a2","A","checkout",1,2], ["a3","A","paid",24,3],
+    ["a3","A","paid",24,3],
+    ["b1","B","view",2,1], ["b2","B","checkout",3,2], ["b3","B","paid",27,3],
+    ["c1","C","view",5,1],
+    ["d1","D","view",10,1], ["d2","D","checkout",11,2], ["d3","D","support",12,3], ["d4","D","paid",14,4],
+    ["e3","E","checkout",20,3], ["e1","E","view",18,1], ["e2","E","paid",19,2],
+    ["f1","F","view",68,1], ["f2","F","checkout",69,2],
+    ["g1","G","checkout",25,1], ["g2","G","paid",26,2],
+    ["c2","C","checkout",6,2,80]
+  ]
+}

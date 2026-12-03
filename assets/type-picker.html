@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typography in use · beethebest</title>
+<link rel="stylesheet" href="presets.css">
+<style>
+body{max-width:62rem;margin:2rem auto;padding:0 1rem;background:var(--surface);color:var(--ink);font:1rem/1.5 system-ui}
+button{min-height:44px;padding:.5rem .85rem;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:.3rem}
+button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.5rem}
+article{margin-block:1.5rem;padding:clamp(1rem,5vw,4rem);border:1px solid var(--line);font-family:var(--body,system-ui)}
+article h2{margin:.5rem 0;font:700 clamp(2rem,7vw,5.2rem)/1.04 var(--heading,system-ui);letter-spacing:-.035em}
+article p{max-width:35ch}
+article a{display:inline-block;padding:.65rem 1rem;background:var(--accent);color:var(--on-accent)}
+output{overflow-wrap:anywhere}
+</style>
+<main>
+<h1>Choose typography</h1>
+<nav aria-label="Typography options">
+<button type="button" id="prev" aria-label="Previous option">←</button>
+<button type="button" id="next" aria-label="Next option">→</button>
+<button type="button" id="load">Load from Google Fonts</button>
+<button type="button" id="choose">Choose</button>
+</nav>
+<p id="status" aria-live="polite"></p>
+<article id="sample">
+<p>Studio / Projects</p>
+<h2>Your project is ready for review.</h2>
+<p>Review drafts, feedback and release decisions. Choose a project to continue.</p>
+<a href="#details">Open projects</a>
+<p id="details">12 active projects · Updated May 18</p>
+</article>
+<p>Verify the license for the exact font version and delivery method. This pack contains no font binaries.</p>
+<p><output id="choice" aria-live="polite"></output></p>
+</main>
+<script>
+const pairs = [
+  ['System','System','system-ui','system-ui'],
+  ['Manrope','Inter','Arial, sans-serif','system-ui'],
+  ['Playfair Display','Source Sans 3','Georgia, serif','Arial, sans-serif'],
+  ['IBM Plex Sans','IBM Plex Mono','system-ui','monospace'],
+  ['Bricolage Grotesque','DM Sans','Trebuchet MS, sans-serif','system-ui'],
+  ['Noto Serif','Noto Sans','Georgia, serif','system-ui']
+];
+const status = document.querySelector('#status');
+const sample = document.querySelector('#sample');
+const choice = document.querySelector('#choice');
+let active = 0;
+let ready = false;
+function update() {
+  const [heading,body,hFallback,bFallback] = pairs[active];
+  sample.style.setProperty('--heading', ready && active > 0 ? '"' + heading + '", ' + hFallback : hFallback);
+  sample.style.setProperty('--body', ready && active > 0 ? '"' + body + '", ' + bFallback : bFallback);
+  status.textContent = (active+1) + ' / ' + pairs.length + ' · ' + (active === 0 ? 'One system typeface' : heading + ' + ' + body) +
+    (ready || active === 0 ? '' : ' · showing fallback fonts');
+}
+function move(delta) {
+  active = (active + delta + pairs.length) % pairs.length;
+  update();
+}
+document.querySelector('#prev').onclick = () => move(-1);
+document.querySelector('#next').onclick = () => move(1);
+document.querySelector('#choose').onclick = () => {
+  choice.textContent = 'Selected: ' + pairs[active][0] + ' / ' + pairs[active][1];
+};
+document.querySelector('nav').addEventListener('keydown', event => {
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  event.preventDefault();
+  move(event.key === 'ArrowLeft' ? -1 : 1);
+});
+document.querySelector('#load').onclick = async function () {
+  this.disabled = true;
+  const families = [...new Set(pairs.slice(1).flatMap(pair => pair.slice(0,2)))].sort();
+  const link = document.createElement('link');
+  link.rel = 'stylesheet';
+  link.href = 'https://fonts.googleapis.com/css2?' + families.map(name =>
+    'family=' + encodeURIComponent(name) + ':wght@400;700').join('&') + '&display=swap';
+  try {
+    await new Promise((resolve,reject) => {
+      link.onload = resolve;
+      link.onerror = reject;
+      document.head.append(link);
+    });
+    await Promise.all(families.map(name => document.fonts.load('400 16px "' + name + '"')));
+    ready = true;
+    update();
+  } catch {
+    this.disabled = false;
+    status.textContent += ' · Google Fonts unavailable';
+  }
+};
+update();
+</script>
+</html>

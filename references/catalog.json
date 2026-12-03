@@ -1,0 +1,66 @@
+{
+  "galleries": [
+    {
+      "name": "Mobbin",
+      "url": "https://mobbin.com/",
+      "role": "Product flows"
+    },
+    {
+      "name": "Behance",
+      "url": "https://www.behance.net/",
+      "role": "Art direction case studies"
+    },
+    {
+      "name": "Dribbble",
+      "url": "https://dribbble.com/",
+      "role": "Composition studies"
+    },
+    {
+      "name": "Awwwards",
+      "url": "https://www.awwwards.com/websites/sites_of_the_day/",
+      "role": "Creative web craft"
+    },
+    {
+      "name": "Page Flows",
+      "url": "https://pageflows.com/",
+      "role": "Task-flow references"
+    },
+    {
+      "name": "A11Y Project",
+      "url": "https://www.a11yproject.com/checklist/",
+      "role": "Accessibility review"
+    }
+  ],
+  "typefaces": [
+    {
+      "heading": "Manrope",
+      "body": "Inter",
+      "role": "Product",
+      "source": "https://fonts.google.com/"
+    },
+    {
+      "heading": "Playfair Display",
+      "body": "Source Sans 3",
+      "role": "Editorial",
+      "source": "https://fonts.google.com/"
+    },
+    {
+      "heading": "IBM Plex Sans",
+      "body": "IBM Plex Mono",
+      "role": "Technical",
+      "source": "https://fonts.google.com/"
+    },
+    {
+      "heading": "Bricolage Grotesque",
+      "body": "DM Sans",
+      "role": "Expressive",
+      "source": "https://fonts.google.com/"
+    },
+    {
+      "heading": "Noto Serif",
+      "body": "Noto Sans",
+      "role": "Multilingual",
+      "source": "https://fonts.google.com/"
+    }
+  ]
+}

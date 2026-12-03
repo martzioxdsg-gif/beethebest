@@ -1,0 +1,11 @@
+# SaaS data and authorization
+
+Record tenant, role, decision, source, freshness, unit, time zone, filters, numerator, denominator and handling of null, zero and missing periods. For distinct daily visitors, 1 paid order / 2 visitors plus 9 / 98 gives a period rate of 10 / 100 = 10%. Deduplicate returning visitors when the metric requires it. Reconcile source rows, KPI, chart points, tooltip, table and export under the same permissions and filters.
+
+Test empty periods, partial days, stale data, error and retry, stable sort, pagination reset, deep links and tenant switching during a pending fetch. Clear stale private data before displaying the next scope. Provide an accessible table or equivalent. Keep comparable periods on identical boundaries.
+
+Port checks subject, action, resource and current membership on every protected server operation. Unknown grants deny access. Allowlist profile edits. Handle role, ownership, tenant and billing changes through dedicated server operations with delegation checks and audit events. Reevaluate access after revocation, including queued jobs, sessions, exports, caches, download links and subscriptions. Klyuch checks scoped joins, aggregates and database constraints with the application's actual database role.
+
+Egida writes expected outcomes before exercising owned fixtures. Cross guest, reader, editor, administrator and revoked membership with own and other organizations and read, change, export and grant actions. Check allowed cases too. A denial must leave data, privileges and queues unchanged. Verify privileged MFA, session expiry, cookie protections, CSRF, parameterized SQL, contextual encoding, upload limits, server-only secrets, dependency state, audit and restore. Critical routes lacking evidence block READY.
+
+[OWASP Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) · [Mass assignment](https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html) · [ASVS](https://asvs.owasp.org/) · [PostgreSQL RLS](https://www.postgresql.org/docs/current/ddl-rowsecurity.html) · [Carbon charts](https://carbondesignsystem.com/data-visualization/overview/) · [Accessible complex images](https://www.w3.org/WAI/tutorials/images/complex/).

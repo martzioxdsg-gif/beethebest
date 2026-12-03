@@ -1,0 +1,24 @@
+{
+  "goal": "Reconcile the period conversion chart",
+  "tasks": [
+    {
+      "id": "reconcile",
+      "owner": "sigma",
+      "status": "done",
+      "revision": "fixture-v2",
+      "next": "",
+      "missing": "",
+      "blocker": ""
+    },
+    {
+      "id": "verify",
+      "owner": "ordin",
+      "status": "active",
+      "revision": "fixture-v2",
+      "next": "Compare table and tooltip against 10/100",
+      "missing": "Current-version tooltip evidence",
+      "blocker": ""
+    }
+  ],
+  "files": []
+}
