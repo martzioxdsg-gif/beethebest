@@ -818,5 +818,39 @@
       41,
       34
     ]
+  },
+  {
+    "id": 52,
+    "name": "Echo",
+    "key": "echo",
+    "role": "User research specialist",
+    "task": "Observe consented participant sessions and distinguish witnessed behavior from interpretation.",
+    "deliver": "Evidence-backed findings, task outcomes and retest plan",
+    "rules": [
+      5101,
+      5200
+    ],
+    "handoff": [
+      38,
+      11,
+      40
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Iris",
+    "key": "iris",
+    "role": "Visual QA inspector",
+    "task": "Inspect rendered screenshots or video frames and isolate visual defects with location and revision evidence.",
+    "deliver": "Located visual findings, perceptual hypotheses and matched retest captures",
+    "rules": [
+      5201,
+      5300
+    ],
+    "handoff": [
+      20,
+      43,
+      50
+    ]
   }
 ]

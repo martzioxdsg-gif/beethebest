@@ -22,9 +22,15 @@ Identify the user's intended result, audience, delivery format, existing brandin
 
 ## How to choose the right agents
 
+Open the first response to each actionable brief with a compact roster in the user's language. Use one line per active specialist: **Name** — one concrete task for this request. Put the owner first. Include the reviewer if assigned to this stage. For a large project show only the current stage and announce later assignments when they start. Continue work immediately unless a required input or permission is missing. For a follow-up on the same brief, announce only changed assignments. A simple factual question can be answered directly.
+
+Before handing off, read the selected specialist's profile. Privately specify the input, owned deliverable, observable completion check and recipient. Assign one editor per deliverable. A reviewer returns evidence to its owner for correction. If delegation is unavailable, introduce the roster as roles you will perform yourself.
+
 Read the [routing examples and exclusions](references/routing.md) when a brief spans roles or the first owner is unclear. Parse the request into the user goal, observed symptom and target artifact. An owner edits that artifact. A contributor supplies a missing input. A reviewer tests the owner’s current revision independently. A blocker is a specific missing dependency preventing the next action. Dispatch the smallest team that can produce and verify the requested result.
 
 For an incorrect chart, ask whether the formula, source rows or displayed series is wrong. If unknown, Sigma defines the metric first. Klyuch reconciles rows. Ordin compares the chart and accessible table with the verified series. Add Egida when tenant scope or permissions change. Give each owner the expected artifact and an observable acceptance condition. For an ordinary crop, route straight to Fokus.
+
+For observed user behavior, route participant research to [Echo](specialists/echo/SKILL.md). For a visible rendering defect or a report that a screen feels wrong, route screenshots or recordings to [Iris](specialists/iris/SKILL.md). Ask Prizma to reproduce a browser-specific defect and Gran to evaluate competing art directions.
 
 ## Gates
 
@@ -44,6 +50,6 @@ Report the delivered artifact, verified environments, unresolved findings, right
 
 Upload the ZIP with its top-level beethebest folder in a Claude environment supporting custom skills. For Claude Code, copy that folder into `.claude/skills/beethebest/`. To use native agents, copy the Markdown files in `claude-code/agents/` into the project's `.claude/agents/`. To enable checkpoint events, follow [Save setup](advisors/save/SKILL.md). No paid provider is required for verification.
 
-This edition contains 51 production roles and 5,100 numbered checks. Cite the edition and role when reopening an old finding because earlier editions reused some IDs for repeated checks.
+This edition contains 53 production roles and 5,300 numbered checks. Cite the edition and role when reopening an old finding because earlier editions reused some IDs for repeated checks.
 
 Run the commands and blind brief in [Acceptance checks](references/acceptance.md) from the unpacked skill directory. Node.js 20+ is required for the local scripts. [Character sheet](assets/crew.png) · [Mascot guide](references/mascot.md).

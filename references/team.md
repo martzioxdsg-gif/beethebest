@@ -53,5 +53,7 @@
 | 49 | [Sigill](../specialists/sigill/SKILL.md) | Asset rights editor | Rights register and cleared substitutions | 4801–4900 |
 | 50 | [Gran](../specialists/gran/SKILL.md) | Independent art critic | Blind comparison and prioritized corrections | 4901–5000 |
 | 51 | [Delta](../specialists/delta/SKILL.md) | Funnel strategist | Reconciled cohort and leak decision | 5001–5100 |
+| 52 | [Echo](../specialists/echo/SKILL.md) | User research specialist | Evidence-backed findings, task outcomes and retest plan | 5101-5200 |
+| 53 | [Iris](../specialists/iris/SKILL.md) | Visual QA inspector | Located visual findings, perceptual hypotheses and matched retest captures | 5201-5300 |
 
 Beethebest leads the studio. Staff advisors: [Mint](../advisors/mint/SKILL.md) and [Save](../advisors/save/SKILL.md). [Growth protocol](studio.md).
