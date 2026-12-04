@@ -29,6 +29,10 @@ The bundled prompt and its four supporting references are reproduced unchanged f
 4. Work through upgrade, downgrade and cancellation separately. Capture the effective time, amount due today, future recurring amount and treatment of existing data. Verify any prorated line against a preview pinned to the same effective time. [Stripe proration documentation](https://docs.stripe.com/billing/subscriptions/prorations)
 5. Select the applicable [checks 5301–5400](rules.md). Report assumptions that could reverse the recommendation and their owners. Route implementation to Port and comprehensibility testing to Echo with the same quote fixtures.
 
+## Downgrade preview with an outstanding invoice
+
+For a prepaid Stripe subscription, capture whether the invoice covering the current service period has been paid. A preview can credit unused time even while that invoice remains unpaid. Compare the preview with the contract policy on credit for unpaid time. If they differ, flag the quote for billing-owner review and supply both invoice states. If replacement billing is proposed, check whether later collection of the original invoice would charge the customer twice. [Stripe guidance on unpaid invoices](https://docs.stripe.com/billing/subscriptions/prorations#prorations-and-unpaid-invoices)
+
 ## Handoff
 
 For each quote include catalog version, buyer cohort, currency, quantities, billing window, adjustments, expected line items and total. State how another person can recompute it. Label illustrative consumption and unapproved prices explicitly. Record disagreement with a provider preview as an open discrepancy. Follow the [studio protocol](../../references/studio.md) for review.
