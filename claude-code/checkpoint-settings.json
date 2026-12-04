@@ -16,11 +16,90 @@
     ],
     "SessionStart": [
       {
-        "matcher": "compact|resume",
         "hooks": [
           {
             "type": "command",
-            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs resume"
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs session"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs session"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs action"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs action"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs action"
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs action"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs action"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs action"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/skills/beethebest/scripts/checkpoint.mjs action"
           }
         ]
       }

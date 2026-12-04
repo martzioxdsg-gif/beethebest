@@ -67,14 +67,43 @@ function atomicWrite(dir,file,data) {
   fs.writeFileSync(tmp,data,{flag:'wx'});
   try { fs.renameSync(tmp,inside(dir,file)); } finally { fs.rmSync(tmp,{force:true}); }
 }
+const actionEvents = new Set(['UserPromptSubmit','PreToolUse','PostToolUse','PostToolUseFailure','SubagentStart','SubagentStop','Stop']);
+function logEvent(dir,ev) {
+  const entry = {at:new Date().toISOString(),event:ev.hook_event_name};
+  if (['PreToolUse','PostToolUse','PostToolUseFailure'].includes(entry.event)) {
+    entry.tool = /^[A-Za-z0-9_-]{1,160}$/.test(ev.tool_name ?? '') ? ev.tool_name : 'unknown';
+    if (typeof ev.tool_use_id === 'string') entry.call = hash(ev.tool_use_id).slice(0,24);
+  }
+  if (typeof ev.agent_id === 'string') entry.agent = hash(ev.agent_id).slice(0,24);
+  fs.mkdirSync(dir,{recursive:true});
+  fs.appendFileSync(inside(dir,'actions.jsonl'),JSON.stringify(entry)+'\n',{mode:0o600});
+}
 function main() {
   const [mode,manualId,input] = process.argv.slice(2);
-  if (!['record','meter','snapshot','resume'].includes(mode)) throw Error('Use record, meter, snapshot or resume');
+  if (!['record','meter','snapshot','resume','session','action'].includes(mode)) throw Error('Unknown checkpoint command');
   const ev = mode === 'record' ? {} : read(0);
   const id = mode === 'record' ? manualId : ev.session_id;
   if (typeof id !== 'string' || !id.trim()) throw Error('Missing session ID');
   const root = fs.realpathSync(process.env.CLAUDE_PROJECT_DIR || ev.workspace?.project_dir || ev.cwd || process.cwd());
   const dir = inside(root,'.beethebest/sessions/' + hash(id));
+  if (mode === 'action') {
+    if (!actionEvents.has(ev.hook_event_name)) throw Error('Unknown action event');
+    logEvent(dir,ev);
+    return;
+  }
+  if (mode === 'session') {
+    if (!['SessionStart','SessionEnd'].includes(ev.hook_event_name)) throw Error('Unknown session event');
+    logEvent(dir,ev);
+    const pointer = inside(dir,'latest');
+    const ledger = inside(dir,'state.json');
+    if (!fs.existsSync(ledger) && !fs.existsSync(pointer)) {
+      try {
+        fs.writeFileSync(ledger,JSON.stringify({goal:'Studio session awaiting its first assignment',tasks:[],files:[]}),{flag:'wx',mode:0o600});
+      } catch(e) { if (e.code !== 'EEXIST') throw e; }
+    }
+    snapshot(root,dir);
+    if (ev.hook_event_name === 'SessionEnd') return;
+  }
   if (mode === 'record') {
     const state = validate(read(input));
     for (const file of state.files) inside(root,file);

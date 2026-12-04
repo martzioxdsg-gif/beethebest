@@ -33,5 +33,25 @@ try {
   assert.match(resumed,/Compare table and tooltip/);assert.doesNotMatch(resumed,/"owner":"sigma"/);
   assert.equal(run(['resume'],{...ev,session_id:'other'}),'');
   state.files=['../outside'];fs.writeFileSync(path.join(dir,'in.json'),JSON.stringify(state));run(['record','one','in.json'],{},1);
+  const lifecycle={...ev,session_id:'new-session'};
+  const start=run(['session'],{...lifecycle,hook_event_name:'SessionStart'});
+  assert.equal(JSON.parse(start).hookSpecificOutput.hookEventName,'SessionStart');
+  const fresh=fs.readdirSync(base).map(k=>path.join(base,k)).find(p=>p!==session);
+  assert.ok(fs.existsSync(path.join(fresh,'latest')));
+  const settings=JSON.parse(fs.readFileSync(new URL('../claude-code/checkpoint-settings.json',import.meta.url)));
+  const events=['UserPromptSubmit','PreToolUse','PostToolUse','PostToolUseFailure','SubagentStart','SubagentStop','Stop'];
+  for (const name of events) {
+    assert.ok(settings.hooks[name][0].hooks[0].command.endsWith(' action'));
+    run(['action'],{...lifecycle,hook_event_name:name,tool_name:'Edit',tool_use_id:'example-call',prompt:'private-example',tool_input:{content:'private-example'},tool_response:'private-example'});
+  }
+  state.files=['asset.txt'];fs.writeFileSync(path.join(dir,'in.json'),JSON.stringify(state));
+  run(['record','new-session','in.json']);
+  run(['session'],{...lifecycle,hook_event_name:'SessionEnd'});
+  const journal=fs.readFileSync(path.join(fresh,'actions.jsonl'),'utf8');
+  assert.doesNotMatch(journal,/private-example|example-call/);
+  assert.deepEqual(journal.trim().split('\n').map(l=>JSON.parse(l).event),['SessionStart',...events,'SessionEnd']);
+  const latest=fs.readFileSync(path.join(fresh,'latest'),'utf8');
+  assert.equal(fs.readFileSync(path.join(fresh,latest,'files','asset.txt'),'utf8'),'revision two');
+  assert.match(run(['session'],{...lifecycle,hook_event_name:'SessionStart',source:'resume'}),/Compare table and tooltip/);
   console.log('PASS checkpoint threshold, deduplication, early compaction, file copies, resume, isolation and path checks');
 } finally {fs.rmSync(dir,{recursive:true,force:true});}
