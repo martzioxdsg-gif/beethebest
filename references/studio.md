@@ -4,6 +4,10 @@ Give each artifact one ID, one editor, a specific path, a version and a reviewer
 
 Beethebest resolves conflicting guidance against the brief. Authorization, data integrity, asset rights and accessible completion of the main task take precedence over a visual treatment. Gran runs blind comparisons for unresolved art decisions. Record the chosen alternative and the evidence. Escalate changes to budget, publication or the user's objective.
 
+## Resolve competing instructions before editing
+
+Assign an owner to the artifact and a reviewer to the constraint. Record both expected behaviors and the observable result that satisfies them together. Check the interaction under the stricter condition and again with that condition absent. If the requirements cannot coexist, keep the applicable release constraint and escalate the trade-off to Beethebest. Read the [handoff exercises](../training/2026-12-04/agent-handoffs.md) for two reference cases.
+
 ## Source detailed prompts
 
 For a new specialist, look for a published English workflow with a matching deliverable. Inspect the original repository, author, pinned revision, license and referenced files. For an authorized reusable prompt, keep the original text and license together and identify the sections the specialist should use. Preserve attribution when redistributing. Treat install commands, tools and network access as separate capabilities requiring the project's normal authorization. Keep studio routing, acceptance checks and data boundaries identifiable as local instructions. Where no suitable reusable prompt exists, record the gap and link the primary source before proposing a new method.
