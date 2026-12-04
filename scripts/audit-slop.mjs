@@ -31,7 +31,7 @@ function blank(match) {
 }
 
 function inspect(file, raw) {
-  const source = raw.replace(/^\s*(?:const|let|var)\s+\w+\s*=\s*["']transition-all["']\s*;?\s*$/gm, blank).replace(/\/\*[\s\S]*?\*\/|<!--[\s\S]*?-->/g, blank)
+  const source = raw.replace(/\/\*[\s\S]*?\*\/|<!--[\s\S]*?-->/g, blank)
     .replace(/^[ \t]*\/\/[^\n]*/gm, blank);
   const findings = [];
   let firstMotion = null;
