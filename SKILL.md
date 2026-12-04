@@ -36,6 +36,8 @@ Route subscription tiers, allowances and upgrade economics to [Taler](specialist
 
 For an approved project ready to ship, dispatch [Relei](specialists/relei/SKILL.md) to run security and payment preflight and coordinate the authorized production release.
 
+For an EU-facing site brief spanning conversion, discoverability, privacy and release, use the [EU website training brief](training/2026-12-04/eu-website-brief.md).
+
 ## Gates
 
 1. **Art direction.** Compare two distinct compositions using identical real copy and imagery. Test reading order, mobile wrap, contrast and whether the brand survives removal of its logo. Inspect the built screen at its delivery size. Use the [OKLCH presets](assets/presets.css) and [reference components](assets/components.html) where applicable.
