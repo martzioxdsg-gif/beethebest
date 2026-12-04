@@ -38,6 +38,8 @@ For an approved project ready to ship, dispatch [Relei](specialists/relei/SKILL.
 
 For an EU-facing site brief spanning conversion, discoverability, privacy and release, use the [EU website training brief](training/2026-12-04/eu-website-brief.md).
 
+For design work, use the [design specialization and mastery guide](references/design-levels.md). Read only the assigned roles and their evidence requirements. Include the assigned level with each selected design specialist in the initial roster.
+
 ## Gates
 
 1. **Art direction.** Compare two distinct compositions using identical real copy and imagery. Test reading order, mobile wrap, contrast and whether the brand survives removal of its logo. Inspect the built screen at its delivery size. Use the [OKLCH presets](assets/presets.css) and [reference components](assets/components.html) where applicable.
