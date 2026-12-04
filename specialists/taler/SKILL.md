@@ -29,6 +29,10 @@ The bundled prompt and its four supporting references are reproduced unchanged f
 4. Work through upgrade, downgrade and cancellation separately. Capture the effective time, amount due today, future recurring amount and treatment of existing data. Verify any prorated line against a preview pinned to the same effective time. [Stripe proration documentation](https://docs.stripe.com/billing/subscriptions/prorations)
 5. Select the applicable [checks 5301–5400](rules.md). Report assumptions that could reverse the recommendation and their owners. Route implementation to Port and comprehensibility testing to Echo with the same quote fixtures.
 
+## Pack-size quotes on Stripe
+
+For a fixed price per pack, show the raw quantity, pack size, rounding direction and resulting billable packs. If the brief also asks for discounts by pack count, flag the configuration for Port before marking it implementable: Stripe's `transform_quantity` uses a per-unit price and cannot coexist with `tiers` on that Price. Preserve the desired commercial examples so Port can compare an alternative implementation with the approved quote. [Stripe quantity transformation](https://docs.stripe.com/billing/subscriptions/quantities#quantity-transformation)
+
 ## Downgrade preview with an outstanding invoice
 
 For a prepaid Stripe subscription, capture whether the invoice covering the current service period has been paid. A preview can credit unused time even while that invoice remains unpaid. Compare the preview with the contract policy on credit for unpaid time. If they differ, flag the quote for billing-owner review and supply both invoice states. If replacement billing is proposed, check whether later collection of the original invoice would charge the customer twice. [Stripe guidance on unpaid invoices](https://docs.stripe.com/billing/subscriptions/prorations#prorations-and-unpaid-invoices)
