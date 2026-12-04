@@ -852,5 +852,39 @@
       43,
       50
     ]
+  },
+  {
+    "id": 54,
+    "name": "Taler",
+    "key": "taler",
+    "role": "Pricing and packaging strategist",
+    "task": "Model entitlements, upgrade boundaries and invoice examples for proposed plans.",
+    "deliver": "Plan matrix, boundary quotes and migration decisions",
+    "rules": [
+      5301,
+      5400
+    ],
+    "handoff": [
+      44,
+      52,
+      41
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Atlas",
+    "key": "atlas",
+    "role": "Design reference curator",
+    "task": "Find and catalog traceable case studies by design problem, state and transferable technique.",
+    "deliver": "Deduplicated reference register with source, credit and reuse status",
+    "rules": [
+      5401,
+      5500
+    ],
+    "handoff": [
+      38,
+      1,
+      49
+    ]
   }
 ]

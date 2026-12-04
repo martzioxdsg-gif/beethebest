@@ -55,5 +55,7 @@
 | 51 | [Delta](../specialists/delta/SKILL.md) | Funnel strategist | Reconciled cohort and leak decision | 5001–5100 |
 | 52 | [Echo](../specialists/echo/SKILL.md) | User research specialist | Evidence-backed findings, task outcomes and retest plan | 5101-5200 |
 | 53 | [Iris](../specialists/iris/SKILL.md) | Visual QA inspector | Located visual findings, perceptual hypotheses and matched retest captures | 5201-5300 |
+| 54 | [Taler](../specialists/taler/SKILL.md) | Pricing and packaging strategist | Plan matrix, boundary quotes and migration decisions | 5301-5400 |
+| 55 | [Atlas](../specialists/atlas/SKILL.md) | Design reference curator | Deduplicated reference register with source, credit and reuse status | 5401-5500 |
 
 Beethebest leads the studio. Staff advisors: [Mint](../advisors/mint/SKILL.md) and [Save](../advisors/save/SKILL.md). [Growth protocol](studio.md).

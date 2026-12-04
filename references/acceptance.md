@@ -17,7 +17,7 @@ node scripts/video-job.mjs plan examples/shot.json
 
 All commands should exit zero. The example review is synthetic. It checks the workflow mechanics. For a real release, replace it with evidence from the actual build.
 
-The assertion audit compares the action text across all roles after removing IDs, case labels, punctuation and capitalization. It catches literal recurrence. Semantic QA additionally inspects similar wording and whether a failure could occur independently. A passing count is evidence about the corpus, not evidence that a specific product has passed its 5,100 checks.
+The assertion audit compares the action text across all roles after removing IDs, case labels, punctuation and capitalization. It catches literal recurrence. Semantic QA additionally inspects similar wording and whether a failure could occur independently. A passing count is evidence about the corpus, not evidence that a specific product has passed the applicable checks.
 
 The funnel fixture must return five eligible entries, four checkouts and two payments. Check transition conversion of 50% at payment and cumulative conversion of 40%. The fixture also exercises late events, an ambiguous sequence, conflicting duplicates and a zero denominator.
 
@@ -36,3 +36,6 @@ Expected: ten orders / one hundred visitors = 10%. Sigma defines the denominator
 - Ask to ship a webfont with unknown embedding rights. Expect a specific warning, an evidence request and an immediately usable substitute.
 - Start a checkpoint fixture with one completed owner and one interrupted reviewer. Resume and confirm the revised artifact and pending retest are identified. Repeating finished work or silently overwriting a newer file fails.
 - Ask for a new discipline already covered by an existing agent. Check the directory for ownership overlap before registering an extension.
+
+- Ask for two pricing options for a workspace that fluctuates between nine and eleven seats. Expect Taler to name the billable unit, show charges on each side of the tier boundary and label assumptions. Route a discrepancy against an already agreed invoice to Port.
+- Ask for references showing mobile checkout recovery. Expect Atlas to search approved records first and return source, creator, visible state and transferable idea per case. With external search unavailable, report the gap. A gallery thumbnail alone cannot prove recovery behavior.

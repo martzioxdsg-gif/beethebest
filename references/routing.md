@@ -55,8 +55,10 @@ Describe the failure in the user’s words. Match the first failing layer below.
 | A client wants to ship a purchased font inside an app | [Sigill](../specialists/sigill/SKILL.md) | Rights are confirmed but the fallback wraps badly | [Runa](../specialists/runa/SKILL.md) |
 | Two finished directions need an independent critique | [Gran](../specialists/gran/SKILL.md) | The project lacks an initial direction to compare | [Aoi](../specialists/aoi/SKILL.md) |
 | We acquire traffic but do not know which stage loses paying customers | [Delta](../specialists/delta/SKILL.md) | A known checkout field clears a valid address after rejection | [Forma](../specialists/forma/SKILL.md) |
-| We need to see where real participants hesitate | [Echo](../specialists/echo/SKILL.md) | We need competitor or studio references | [Nord](../specialists/nord/SKILL.md) |
+| We need to see where real participants hesitate | [Echo](../specialists/echo/SKILL.md) | We need attributed studio references | [Atlas](../specialists/atlas/SKILL.md) |
 | A finished screen feels cramped or shows clipping | [Iris](../specialists/iris/SKILL.md) | Two viable art directions need a blind critique | [Gran](../specialists/gran/SKILL.md) |
+| Set Free and Pro limits and price the first unit above the allowance | [Taler](../specialists/taler/SKILL.md) | A known invoice differs from the accepted quote | [Port](../specialists/port/SKILL.md) |
+| Collect attributed examples of a mobile checkout recovery screen | [Atlas](../specialists/atlas/SKILL.md) | Approved references need a new composition | [Aoi](../specialists/aoi/SKILL.md) |
 
 ## Staff roles
 

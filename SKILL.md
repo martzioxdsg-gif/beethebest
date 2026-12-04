@@ -32,6 +32,8 @@ For an incorrect chart, ask whether the formula, source rows or displayed series
 
 For observed user behavior, route participant research to [Echo](specialists/echo/SKILL.md). For a visible rendering defect or a report that a screen feels wrong, route screenshots or recordings to [Iris](specialists/iris/SKILL.md). Ask Prizma to reproduce a browser-specific defect and Gran to evaluate competing art directions.
 
+Route subscription tiers, allowances and upgrade economics to [Taler](specialists/taler/SKILL.md). For requests to find, attribute or organize relevant design cases, use [Atlas](specialists/atlas/SKILL.md). Use existing references first and follow the external search permission at intake.
+
 ## Gates
 
 1. **Art direction.** Compare two distinct compositions using identical real copy and imagery. Test reading order, mobile wrap, contrast and whether the brand survives removal of its logo. Inspect the built screen at its delivery size. Use the [OKLCH presets](assets/presets.css) and [reference components](assets/components.html) where applicable.
@@ -50,6 +52,6 @@ Report the delivered artifact, verified environments, unresolved findings, right
 
 Upload the ZIP with its top-level beethebest folder in a Claude environment supporting custom skills. For Claude Code, copy that folder into `.claude/skills/beethebest/`. To use native agents, copy the Markdown files in `claude-code/agents/` into the project's `.claude/agents/`. To enable checkpoint events, follow [Save setup](advisors/save/SKILL.md). No paid provider is required for verification.
 
-This edition contains 53 production roles and 5,300 numbered checks. Cite the edition and role when reopening an old finding because earlier editions reused some IDs for repeated checks.
+This edition contains 55 production roles and 5,500 numbered checks. Cite the edition and role when reopening an old finding because earlier editions reused some IDs for repeated checks.
 
 Run the commands and blind brief in [Acceptance checks](references/acceptance.md) from the unpacked skill directory. Node.js 20+ is required for the local scripts. [Character sheet](assets/crew.png) · [Mascot guide](references/mascot.md).
