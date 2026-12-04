@@ -7,6 +7,10 @@ try {
   const review=JSON.parse(fs.readFileSync(file,'utf8'));
   const errors=[], scopes=new Set(), ids=new Set(), covered=new Set();
   if (!Object.hasOwn(mandatory,review.type)) errors.push('Unknown project type.');
+  const website = ['web','portfolio'].includes(review.type);
+  if (website && review.accessScope !== undefined && !['public-only','protected'].includes(review.accessScope)) {
+    errors.push('Unknown accessScope: use public-only or protected.');
+  }
   for(const a of review.artifacts){
     if (!a.id || ids.has(a.id)) errors.push('Missing or duplicate artifact ID: '+a.id);
     ids.add(a.id);
@@ -24,6 +28,9 @@ try {
     covered.add(a.gate);
   }
   for(const g of mandatory[review.type]||[])if(!covered.has(g))errors.push('Missing gate: '+g);
+  if (website && review.accessScope !== 'public-only' && !covered.has('security')) {
+    errors.push('Security sign-off required for protected or unclassified websites.');
+  }
   console.log(JSON.stringify({ready:!errors.length,errors},null,2));process.exitCode=errors.length?1:0;
 } catch(e){console.error(e.message);process.exitCode=2;}
 
