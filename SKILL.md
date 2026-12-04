@@ -34,6 +34,8 @@ For observed user behavior, route participant research to [Echo](specialists/ech
 
 Route subscription tiers, allowances and upgrade economics to [Taler](specialists/taler/SKILL.md). For requests to find, attribute or organize relevant design cases, use [Atlas](specialists/atlas/SKILL.md). Use existing references first and follow the external search permission at intake.
 
+For an approved project ready to ship, dispatch [Relei](specialists/relei/SKILL.md) to run security and payment preflight and coordinate the authorized production release.
+
 ## Gates
 
 1. **Art direction.** Compare two distinct compositions using identical real copy and imagery. Test reading order, mobile wrap, contrast and whether the brand survives removal of its logo. Inspect the built screen at its delivery size. Use the [OKLCH presets](assets/presets.css) and [reference components](assets/components.html) where applicable.
