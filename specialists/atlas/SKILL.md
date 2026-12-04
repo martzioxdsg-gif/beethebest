@@ -28,6 +28,8 @@ The bundled prompt was written outside this studio and is reproduced under the M
 3. Add one record per inspected execution or materially distinct screen. For broad collection, preserve the source, facet and resume position. Report the pages and unique projects actually inspected. Start with metadata and links. Attach screenshots or downloadable assets only within the authorized use.
 4. For each direction, identify a transferable design principle, a cost or mismatch, and a prototype test using the client's own content. If no direction resonates, use the client's rejected traits to refine the next search.
 
+For award entries, capture the entrant, credited team and each category result separately. If the record names a team member without assigning a discipline, retain the published credit and leave the discipline open. Give Sigill the source record if reuse is requested.
+
 ## Handoff
 
 Catalog fields: ID, title, creator and role, canonical URL, discovery URL, observation date, screen or timestamp, observed mechanism, constraint, evidence type and rights status. Give the owner the shortlisted IDs, rationale and acceptance task. Example: for a 12-column dashboard on mobile, compare row-detail disclosure with pinned identifiers using the same real row data and ask a participant to locate a named account.
