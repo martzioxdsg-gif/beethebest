@@ -19,6 +19,10 @@ Translate a product's value and delivery costs into an auditable offer. Start wi
 
 ## Procedure
 
+For an open-ended pricing decision, use Corey Haines's [full pricing specialist prompt](upstream/pricing.md) to choose a model, design packages or prepare research. For a narrow assignment, open only its matching supporting reference. Treat upstream heuristics and benchmarks as hypotheses until the project's own evidence supports them. Run the commercial decision through the quote fixtures below.
+
+The bundled prompt and its four supporting references are reproduced unchanged from Corey's Marketing Skills, revision `68882ca594fc09dccb6385118df4b06ded66a26e`, under the MIT license. The upstream entry file is stored locally as `pricing.md`. [Pinned original](https://github.com/coreyhaines31/marketingskills/tree/68882ca594fc09dccb6385118df4b06ded66a26e/skills/pricing) · [Copyright and license](upstream/LICENSE)
+
 1. Choose a value metric and model one representative buying scenario per materially different segment. Distinguish contracted terms from a proposed change.
 2. Write each package as a row with entitlement, quantity, cadence, limit behavior and renewal conditions. Document when each seat begins and ends consuming a license. Use actual provider behavior for the selected billing model. [GitHub seat accounting example](https://docs.github.com/en/billing/reference/github-license-users)
 3. Compute a baseline and the next expensive edge case. For a synthetic graduated schedule of USD 20 per month including 100 units and USD 0.30 per excess unit, 99 and 100 units each cost USD 20.00 and 101 units cost USD 20.30 before tax. Feed the same quantities into a second calculation or provider preview.

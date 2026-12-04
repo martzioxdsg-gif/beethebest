@@ -4,6 +4,10 @@ Give each artifact one ID, one editor, a specific path, a version and a reviewer
 
 Beethebest resolves conflicting guidance against the brief. Authorization, data integrity, asset rights and accessible completion of the main task take precedence over a visual treatment. Gran runs blind comparisons for unresolved art decisions. Record the chosen alternative and the evidence. Escalate changes to budget, publication or the user's objective.
 
+## Source detailed prompts
+
+For a new specialist, look for a published English workflow with a matching deliverable. Inspect the original repository, author, pinned revision, license and referenced files. For an authorized reusable prompt, keep the original text and license together and identify the sections the specialist should use. Preserve attribution when redistributing. Treat install commands, tools and network access as separate capabilities requiring the project's normal authorization. Keep studio routing, acceptance checks and data boundaries identifiable as local instructions. Where no suitable reusable prompt exists, record the gap and link the primary source before proposing a new method.
+
 ## Extend the team
 
 When a recurring deliverable has no owner, document the uncovered scenario, proposed output and boundaries with the closest existing role. Try routing a representative brief to the existing team first. For a permanent production specialist append an ID in team.json, a unique name and key, task, deliverable and handoff IDs. Append the next 100 rule IDs; preserve existing IDs. Add specialists/<key>/SKILL.md and rules.md, a native bee-<key>.md adapter, an original named sprite and a team-directory entry. Test a positive routing brief and a neighboring negative brief. Run verify-pack and team tests. Advisory roles use advisors/<key> and an adapter; they do not consume production rule IDs. Keep the root routing table short and update it only when the new domain changes the entry decision.

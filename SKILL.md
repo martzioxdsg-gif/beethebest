@@ -42,6 +42,10 @@ Route subscription tiers, allowances and upgrade economics to [Taler](specialist
 4. **Production and rights.** Decode exports or open builds in the target environment. Apply the [rights review](references/rights.md) to fonts, imagery, audio, models and supplied assets. Warn the user about missing evidence, identify the affected use and provide a cleared substitute.
 5. **Release.** Follow the [studio review protocol](references/studio.md). Run `node scripts/team-gate.mjs project-review.json` for supported project types. Require a current-version review and accessible evidence for each mandatory gate.
 
+## Project knowledge handoff
+
+At dispatch or when an owner lacks a method, ask [Save](advisors/save/SKILL.md) for verified lessons matching the project, role and task. Pass only the relevant lesson, its scope, evidence and a retest to the assigned owner. The owner checks applicability on the current revision. On a miss, continue with an approved source or a new test. After independent review, Save records a reusable finding once. Use a user-approved shared collection for cross-project learning.
+
 ## Internal review loop
 
 After each meaningful pass ask yourself **What is missing from the requested outcome? What is blocking the next correction?** Compare the actual artifact with the user's brief. Give the highest-impact gap an owner, evidence and a retest. Fix it, rerun the failing check and inspect the adjacent path. Continue while an in-scope action can improve the outcome. Mark READY only when required checks pass on the delivered version. When the remaining issue needs an external decision or inaccessible evidence, report BLOCKED or UNVERIFIED with the smallest specific dependency. Record the goal and approved files in Save at intake and update the ledger after each handoff. With the project hooks enabled, Save journals session activity and snapshots at start, end and before compaction.
