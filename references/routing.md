@@ -63,3 +63,7 @@ Describe the failure in the user’s words. Match the first failing layer below.
 ## Staff roles
 
 Repeated reads or large tool outputs: use [Mint](../advisors/mint/SKILL.md) to reduce wasted context. Context pressure or interrupted assignments: use [Save](../advisors/save/SKILL.md) to preserve and resume work. The lead makes dispatch decisions.
+
+## Hand off a historical rule
+
+For a citation from the 55-role edition, run `node scripts/historical-handoff.mjs Sota 3901` from the package root. The command writes Markdown to stdout for inclusion in the brief, with the original name, rule number, revision-pinned source and approved successor. Use the installed registry for current dispatch. If the name and number disagree, inspect the original issue before assigning work. See the [ownership map](legacy-owners.json).
