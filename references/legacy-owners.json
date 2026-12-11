@@ -1,0 +1,557 @@
+{
+  "sourceRevision": "995c3430b67e73a15ec145bc97a9ee13493d74a3",
+  "purpose": "Resolve a historical specialist or rule to its original evidence and its approved successor for new work. The installed team registry determines which roster is active.",
+  "lookup": "Use source revision and legacy rule number together. Match either legacyKey or displayName for a character lookup. successorKey designates responsibility and does not imply rule equivalence.",
+  "entries": [
+    {
+      "legacyKey": "aoi",
+      "displayName": "Aoi",
+      "legacyRules": [
+        1,
+        100
+      ],
+      "rulebook": "specialists/aoi/rules.md",
+      "successorKey": "aoi"
+    },
+    {
+      "legacyKey": "kado",
+      "displayName": "Kado",
+      "legacyRules": [
+        101,
+        200
+      ],
+      "rulebook": "specialists/kado/rules.md",
+      "successorKey": "aoi"
+    },
+    {
+      "legacyKey": "runa",
+      "displayName": "Runa",
+      "legacyRules": [
+        201,
+        300
+      ],
+      "rulebook": "specialists/runa/rules.md",
+      "successorKey": "aoi"
+    },
+    {
+      "legacyKey": "chroma",
+      "displayName": "Chroma",
+      "legacyRules": [
+        301,
+        400
+      ],
+      "rulebook": "specialists/chroma/rules.md",
+      "successorKey": "aoi"
+    },
+    {
+      "legacyKey": "maai",
+      "displayName": "Maai",
+      "legacyRules": [
+        401,
+        500
+      ],
+      "rulebook": "specialists/maai/rules.md",
+      "successorKey": "aoi"
+    },
+    {
+      "legacyKey": "luma",
+      "displayName": "Luma",
+      "legacyRules": [
+        501,
+        600
+      ],
+      "rulebook": "specialists/luma/rules.md",
+      "successorKey": "orbit"
+    },
+    {
+      "legacyKey": "slovo",
+      "displayName": "Slovo",
+      "legacyRules": [
+        601,
+        700
+      ],
+      "rulebook": "specialists/slovo/rules.md",
+      "successorKey": "tropa"
+    },
+    {
+      "legacyKey": "bloki",
+      "displayName": "Bloki",
+      "legacyRules": [
+        701,
+        800
+      ],
+      "rulebook": "specialists/bloki/rules.md",
+      "successorKey": "aoi"
+    },
+    {
+      "legacyKey": "vuey",
+      "displayName": "Vuey",
+      "legacyRules": [
+        801,
+        900
+      ],
+      "rulebook": "specialists/vuey/rules.md",
+      "successorKey": "tropa"
+    },
+    {
+      "legacyKey": "tessera",
+      "displayName": "Tessera",
+      "legacyRules": [
+        901,
+        1000
+      ],
+      "rulebook": "specialists/tessera/rules.md",
+      "successorKey": "aoi"
+    },
+    {
+      "legacyKey": "tropa",
+      "displayName": "Tropa",
+      "legacyRules": [
+        1001,
+        1100
+      ],
+      "rulebook": "specialists/tropa/rules.md",
+      "successorKey": "tropa"
+    },
+    {
+      "legacyKey": "vektor",
+      "displayName": "Vektor",
+      "legacyRules": [
+        1101,
+        1200
+      ],
+      "rulebook": "specialists/vektor/rules.md",
+      "successorKey": "tropa"
+    },
+    {
+      "legacyKey": "forma",
+      "displayName": "Forma",
+      "legacyRules": [
+        1201,
+        1300
+      ],
+      "rulebook": "specialists/forma/rules.md",
+      "successorKey": "tropa"
+    },
+    {
+      "legacyKey": "vesta",
+      "displayName": "Vesta",
+      "legacyRules": [
+        1301,
+        1400
+      ],
+      "rulebook": "specialists/vesta/rules.md",
+      "successorKey": "tropa"
+    },
+    {
+      "legacyKey": "irida",
+      "displayName": "Irida",
+      "legacyRules": [
+        1401,
+        1500
+      ],
+      "rulebook": "specialists/irida/rules.md",
+      "successorKey": "iris"
+    },
+    {
+      "legacyKey": "lingva",
+      "displayName": "Lingva",
+      "legacyRules": [
+        1501,
+        1600
+      ],
+      "rulebook": "specialists/lingva/rules.md",
+      "successorKey": "tropa"
+    },
+    {
+      "legacyKey": "ordin",
+      "displayName": "Ordin",
+      "legacyRules": [
+        1601,
+        1700
+      ],
+      "rulebook": "specialists/ordin/rules.md",
+      "successorKey": "tropa"
+    },
+    {
+      "legacyKey": "tempo",
+      "displayName": "Tempo",
+      "legacyRules": [
+        1701,
+        1800
+      ],
+      "rulebook": "specialists/tempo/rules.md",
+      "successorKey": "stezhok"
+    },
+    {
+      "legacyKey": "yakor",
+      "displayName": "Yakor",
+      "legacyRules": [
+        1801,
+        1900
+      ],
+      "rulebook": "specialists/yakor/rules.md",
+      "successorKey": "stezhok"
+    },
+    {
+      "legacyKey": "prizma",
+      "displayName": "Prizma",
+      "legacyRules": [
+        1901,
+        2000
+      ],
+      "rulebook": "specialists/prizma/rules.md",
+      "successorKey": "iris"
+    },
+    {
+      "legacyKey": "ossil",
+      "displayName": "Ossil",
+      "legacyRules": [
+        2001,
+        2100
+      ],
+      "rulebook": "agents/21-motion-spring-physics.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "impuls",
+      "displayName": "Impuls",
+      "legacyRules": [
+        2101,
+        2200
+      ],
+      "rulebook": "agents/22-motion-interruptibility-warden.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "flippa",
+      "displayName": "Flippa",
+      "legacyRules": [
+        2201,
+        2300
+      ],
+      "rulebook": "agents/23-motion-layout-morphing.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "inero",
+      "displayName": "Inero",
+      "legacyRules": [
+        2301,
+        2400
+      ],
+      "rulebook": "agents/24-motion-gesture-drag-physics.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "silla",
+      "displayName": "Silla",
+      "legacyRules": [
+        2401,
+        2500
+      ],
+      "rulebook": "agents/25-motion-kinetic-typography.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "rill",
+      "displayName": "Rill",
+      "legacyRules": [
+        2501,
+        2600
+      ],
+      "rulebook": "agents/26-motion-scroll-choreography.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "origo",
+      "displayName": "Origo",
+      "legacyRules": [
+        2601,
+        2700
+      ],
+      "rulebook": "agents/27-motion-overlay-popover-craft.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "virid",
+      "displayName": "Virid",
+      "legacyRules": [
+        2701,
+        2800
+      ],
+      "rulebook": "agents/28-motion-svg-canvas-shaders.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "hertz",
+      "displayName": "Hertz",
+      "legacyRules": [
+        2801,
+        2900
+      ],
+      "rulebook": "agents/29-motion-gpu-60fps-enforcer.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "tisha",
+      "displayName": "Tisha",
+      "legacyRules": [
+        2901,
+        3000
+      ],
+      "rulebook": "agents/30-motion-a11y-reduced-motion.md",
+      "successorKey": "flippa"
+    },
+    {
+      "legacyKey": "mayak",
+      "displayName": "Mayak",
+      "legacyRules": [
+        3001,
+        3100
+      ],
+      "rulebook": "specialists/mayak/rules.md",
+      "successorKey": "delta"
+    },
+    {
+      "legacyKey": "lokus",
+      "displayName": "Lokus",
+      "legacyRules": [
+        3101,
+        3200
+      ],
+      "rulebook": "specialists/lokus/rules.md",
+      "successorKey": "delta"
+    },
+    {
+      "legacyKey": "egida",
+      "displayName": "Egida",
+      "legacyRules": [
+        3201,
+        3300
+      ],
+      "rulebook": "specialists/egida/rules.md",
+      "successorKey": "egida"
+    },
+    {
+      "legacyKey": "klyuch",
+      "displayName": "Klyuch",
+      "legacyRules": [
+        3301,
+        3400
+      ],
+      "rulebook": "specialists/klyuch/rules.md",
+      "successorKey": "stezhok"
+    },
+    {
+      "legacyKey": "skail",
+      "displayName": "Skail",
+      "legacyRules": [
+        3401,
+        3500
+      ],
+      "rulebook": "specialists/skail/rules.md",
+      "successorKey": "orbit"
+    },
+    {
+      "legacyKey": "orbit",
+      "displayName": "Orbit",
+      "legacyRules": [
+        3501,
+        3600
+      ],
+      "rulebook": "specialists/orbit/rules.md",
+      "successorKey": "orbit"
+    },
+    {
+      "legacyKey": "plyush",
+      "displayName": "Plyush",
+      "legacyRules": [
+        3601,
+        3700
+      ],
+      "rulebook": "specialists/plyush/rules.md",
+      "successorKey": "orbit"
+    },
+    {
+      "legacyKey": "nord",
+      "displayName": "Nord",
+      "legacyRules": [
+        3701,
+        3800
+      ],
+      "rulebook": "specialists/nord/rules.md",
+      "successorKey": "atlas"
+    },
+    {
+      "legacyKey": "yantar",
+      "displayName": "Yantar",
+      "legacyRules": [
+        3801,
+        3900
+      ],
+      "rulebook": "specialists/yantar/rules.md",
+      "successorKey": "delta"
+    },
+    {
+      "legacyKey": "nektar",
+      "displayName": "Sota",
+      "legacyRules": [
+        3901,
+        4000
+      ],
+      "rulebook": "specialists/nektar/rules.md",
+      "successorKey": "delta"
+    },
+    {
+      "legacyKey": "sigma",
+      "displayName": "Sigma",
+      "legacyRules": [
+        4001,
+        4100
+      ],
+      "rulebook": "specialists/sigma/rules.md",
+      "successorKey": "delta"
+    },
+    {
+      "legacyKey": "fokus",
+      "displayName": "Fokus",
+      "legacyRules": [
+        4101,
+        4200
+      ],
+      "rulebook": "specialists/fokus/rules.md",
+      "successorKey": "orbit"
+    },
+    {
+      "legacyKey": "stezhok",
+      "displayName": "Stezhok",
+      "legacyRules": [
+        4201,
+        4300
+      ],
+      "rulebook": "specialists/stezhok/rules.md",
+      "successorKey": "stezhok"
+    },
+    {
+      "legacyKey": "port",
+      "displayName": "Port",
+      "legacyRules": [
+        4301,
+        4400
+      ],
+      "rulebook": "specialists/port/rules.md",
+      "successorKey": "stezhok"
+    },
+    {
+      "legacyKey": "stapel",
+      "displayName": "Stapel",
+      "legacyRules": [
+        4401,
+        4500
+      ],
+      "rulebook": "specialists/stapel/rules.md",
+      "successorKey": "stapel"
+    },
+    {
+      "legacyKey": "relei",
+      "displayName": "Relei",
+      "legacyRules": [
+        4501,
+        4600
+      ],
+      "rulebook": "specialists/relei/rules.md",
+      "successorKey": "stapel"
+    },
+    {
+      "legacyKey": "kvarz",
+      "displayName": "Kvarz",
+      "legacyRules": [
+        4601,
+        4700
+      ],
+      "rulebook": "specialists/kvarz/rules.md",
+      "successorKey": "orbit"
+    },
+    {
+      "legacyKey": "kinos",
+      "displayName": "Kinos",
+      "legacyRules": [
+        4701,
+        4800
+      ],
+      "rulebook": "specialists/kinos/rules.md",
+      "successorKey": "orbit"
+    },
+    {
+      "legacyKey": "sigill",
+      "displayName": "Sigill",
+      "legacyRules": [
+        4801,
+        4900
+      ],
+      "rulebook": "specialists/sigill/rules.md",
+      "successorKey": "atlas"
+    },
+    {
+      "legacyKey": "gran",
+      "displayName": "Gran",
+      "legacyRules": [
+        4901,
+        5000
+      ],
+      "rulebook": "specialists/gran/rules.md",
+      "successorKey": "iris"
+    },
+    {
+      "legacyKey": "delta",
+      "displayName": "Delta",
+      "legacyRules": [
+        5001,
+        5100
+      ],
+      "rulebook": "specialists/delta/rules.md",
+      "successorKey": "delta"
+    },
+    {
+      "legacyKey": "echo",
+      "displayName": "Echo",
+      "legacyRules": [
+        5101,
+        5200
+      ],
+      "rulebook": "specialists/echo/rules.md",
+      "successorKey": "atlas"
+    },
+    {
+      "legacyKey": "iris",
+      "displayName": "Iris",
+      "legacyRules": [
+        5201,
+        5300
+      ],
+      "rulebook": "specialists/iris/rules.md",
+      "successorKey": "iris"
+    },
+    {
+      "legacyKey": "taler",
+      "displayName": "Taler",
+      "legacyRules": [
+        5301,
+        5400
+      ],
+      "rulebook": "specialists/taler/rules.md",
+      "successorKey": "delta"
+    },
+    {
+      "legacyKey": "atlas",
+      "displayName": "Atlas",
+      "legacyRules": [
+        5401,
+        5500
+      ],
+      "rulebook": "specialists/atlas/rules.md",
+      "successorKey": "atlas"
+    }
+  ]
+}
