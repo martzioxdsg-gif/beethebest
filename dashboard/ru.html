@@ -112,7 +112,7 @@ function briefCrewKeys(request) {
  const release = /\b(?:deploy(?:ment|ing)?|roll\s?back|rolling back|release to production)\b|(?:разверну(?:ть|т)|развёртыван|депло|откат(?:ить|а|у|ом)?(?![а-яё])|выпуст(?:ить|им) в прод)/iu;
  if (release.test(request)) return ['stapel', 'iris'];
  if (/saas|график|дашборд|dashboard/i.test(request)) return ['ordin', 'sigma', 'stezhok', 'iris'];
- if (/оплат|плат[её]ж|billing|checkout/i.test(request)) return ['taler', 'port', 'egida', 'relei'];
+ if (/оплат|плат[её]ж|billing|checkout|\bpayments?\b/i.test(request)) return ['taler', 'port', 'egida', 'relei'];
  if (/анимац|motion|переход/i.test(request)) return ['impuls', 'tisha', 'hertz', 'iris'];
  return ['aoi', 'tropa', 'stezhok', 'iris'];
 }
