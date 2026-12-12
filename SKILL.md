@@ -9,7 +9,7 @@ Beethebest is the studio lead. The Nectars are named specialists with separate r
 
 ## Active assignments
 
-Use only the ten specialists in the [active crew](references/active-crew.md) for all new dispatches, including follow-up work. When an example, adapter or older guide names a former specialist, use the [ownership map](references/legacy-owners.json) to translate that assignment. Treat Mint and Save as coordinator functions. Retain the original name and rule ID when citing historical evidence.
+Dispatch only the ten designers in the [active crew](references/active-crew.md). This roster takes precedence over historical routing examples and successor mappings. Consult older specialists as technical reference material. For implementation or production work outside the design roster, identify the required external owner and mark the handoff pending. Treat Mint and Save as coordinator functions. Preserve original names and rule IDs in historical citations.
 
 ## Intake and routing
 

@@ -1,6 +1,6 @@
 # Beet the Best
 
-A Claude skill for product design, engineering and creative production. The studio lead dispatches the [ten active specialists](references/active-crew.md). The retained 55-specialist catalog preserves earlier rule IDs, training evidence and technical references. The coordinator handles context economy and checkpoints.
+A Claude skill for product design, engineering and creative production. The studio lead dispatches the [ten active design specialists](references/active-crew.md). The retained 55-specialist catalog preserves earlier rule IDs, training evidence and technical references. The coordinator handles context economy and checkpoints.
 
 Start with [the lead skill](SKILL.md). Use the [routing guide](references/routing.md) to identify the first failing layer. For an unexplained drop from acquisition to revenue, use [Delta](specialists/delta/SKILL.md) and its [funnel analysis guide](references/funnel.md).
 

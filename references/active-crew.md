@@ -1,18 +1,18 @@
-# Active studio crew
+# Design studio roster
 
-Select one working owner and, when needed, a different reviewer. Choose by demonstrable fit to the requested deliverable. Existing level badges record prior assessments. The ten seats cover the production workflow.
+Choose a lead by the design decision at stake. Add a reviewer with a different responsibility. These ten seats are selected for complementary design skills. Level badges retain their existing evidence.
 
-| Specialist | Responsibility | Deliverable |
+| Specialist | Design responsibility | Deliverable |
 |---|---|---|
-| Atlas | Research and reference lead | Research brief with source links and reuse decisions |
-| Aoi | Brand and design lead | Approved visual direction and documented component tokens |
-| Tropa | Product and UX lead | Testable user journeys and interface states |
-| Flippa | Motion lead | Motion specifications with timing and accessibility checks |
-| Orbit | Media production lead | Reviewed production assets and export specifications |
-| Delta | Growth and discovery lead | Funnel diagnosis and measurable experiment plan |
-| Stezhok | Full-stack implementation lead | Working implementation with integration evidence |
-| Egida | Security and privacy lead | Security findings, verification evidence and release blockers |
-| Iris | Independent quality lead | Acceptance report with reproducible findings |
-| Stapel | Release and reliability lead | Traceable release with recovery evidence |
+| Aoi | Art director | Two compositions using identical product content |
+| Atlas | Design reference curator | Deduplicated reference register with source, credit and reuse status |
+| Kado | Composition designer | Annotated grid and reading order |
+| Runa | Typographer | Interactive specimen, size scale and fallback stack |
+| Tessera | Design system architect | Token map and exception register |
+| Tropa | Product journey designer | Journey map with abandonment evidence |
+| Irida | Accessibility specialist | Keyboard and screen-reader test record |
+| Flippa | Layout motion designer | FLIP measurements and layout-shift trace |
+| Iris | Visual QA inspector | Located visual findings, perceptual hypotheses and matched retest captures |
+| Gran | Independent art critic | Blind comparison and prioritized corrections |
 
-Resolve historical specialist names through the [ownership map](legacy-owners.json). Consult their technical rulebooks as reference material. Use the active owner for every new assignment. Beet the Best coordinates the ten seats, including checkpointing and context economy.
+Aoi sets the direction; Gran judges the result against the brief. Iris records reproducible visual defects and verifies corrections. Irida owns accessibility assessment. Tropa owns user journeys, including checkout UX. Engineering, payment processing, security approval and deployment require external implementation owners. Beet the Best coordinates the studio and preserves context and training history.
