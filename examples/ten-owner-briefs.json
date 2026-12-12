@@ -1,64 +1,66 @@
 {
-  "edition": "ten-owner candidate",
-  "scope": "Use each localized request in its matching dashboard. The first suggestion is the working owner. Check the remaining required crew and verify that every suggested key belongs to the candidate registry. Use synthetic text only.",
+  "edition": "active design studio",
+  "scope": "Use each localized request in its matching dashboard. Enter historicalEvidence in the separate Previous work field when supplied. Check first owner, required collaborators and active roster membership. Verify that Markdown retains the evidence verbatim. Check download and preview separately.",
   "cases": [
     {
-      "scenario": "release",
+      "scenario": "typography",
       "request": {
-        "en": "Roll back the checkout change.",
-        "ru": "Откатить изменение оплаты."
+        "en": "Set the typography for a bilingual headline.",
+        "ru": "Подобрать шрифт для двуязычного заголовка."
       },
-      "expectedFirst": "stapel",
+      "expectedFirst": "runa",
       "requiredCrew": [
+        "kado",
         "iris"
-      ]
+      ],
+      "historicalEvidence": "Sota rule 3901 — payment checkout: https://github.com/martzioxdsg-gif/beethebest/blob/995c3430b67e73a15ec145bc97a9ee13493d74a3/specialists/nektar/rules.md"
     },
     {
-      "scenario": "saas",
+      "scenario": "checkout-ux",
       "request": {
-        "en": "Build a SaaS dashboard for order history.",
-        "ru": "Собрать дашборд истории заказов."
+        "en": "Design the checkout journey.",
+        "ru": "Спроектировать сценарий оплаты."
       },
       "expectedFirst": "tropa",
       "requiredCrew": [
-        "stezhok",
-        "iris"
-      ]
-    },
-    {
-      "scenario": "payment",
-      "request": {
-        "en": "Repair a failed payment.",
-        "ru": "Исправить ошибку платежа."
-      },
-      "expectedFirst": "stezhok",
-      "requiredCrew": [
-        "egida",
+        "tessera",
         "iris"
       ]
     },
     {
       "scenario": "motion",
       "request": {
-        "en": "Repair the tab transition animation.",
-        "ru": "Исправить анимацию перехода вкладок."
+        "en": "Design the tab transition animation.",
+        "ru": "Спроектировать анимацию перехода вкладок."
       },
       "expectedFirst": "flippa",
       "requiredCrew": [
+        "irida",
         "iris"
       ]
     },
     {
-      "scenario": "general",
+      "scenario": "reference-research",
       "request": {
-        "en": "Build the project described in the attached brief.",
-        "ru": "Собрать проект по приложенному заданию."
+        "en": "Find editorial reference projects.",
+        "ru": "Найти референсы редакционных проектов."
+      },
+      "expectedFirst": "atlas",
+      "requiredCrew": [
+        "aoi",
+        "gran"
+      ]
+    },
+    {
+      "scenario": "brand",
+      "request": {
+        "en": "Design a museum identity.",
+        "ru": "Разработать бренд музея."
       },
       "expectedFirst": "aoi",
       "requiredCrew": [
-        "tropa",
-        "stezhok",
-        "iris"
+        "runa",
+        "gran"
       ]
     }
   ]
