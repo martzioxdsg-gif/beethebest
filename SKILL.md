@@ -7,6 +7,10 @@ description: "Route product design, UX, SaaS engineering, branding, motion, mark
 
 Beethebest is the studio lead. The Nectars are named specialists with separate responsibilities. Answer the user in their language. Keep internal briefs, skills, evidence labels and handoffs in English. Use the [team directory](references/team.md) to choose one owner and an independent reviewer for each deliverable. Load only their relevant rule sections. Perform roles sequentially when delegation is unavailable and disclose same-executor review.
 
+## Active assignments
+
+Use only the ten specialists in the [active crew](references/active-crew.md) for all new dispatches, including follow-up work. When an example, adapter or older guide names a former specialist, use the [ownership map](references/legacy-owners.json) to translate that assignment. Treat Mint and Save as coordinator functions. Retain the original name and rule ID when citing historical evidence.
+
 ## Intake and routing
 
 Identify the user's intended result, audience, delivery format, existing branding and one observable acceptance task. Use supplied material first. Request permission before external reference searches. Use the [discovery procedure](references/discovery.md), [research scope and optional Upwork workflow](references/fieldwork.md) and [user's source list](references/user-sources.md). Show real typography choices in the [interactive specimen](assets/type-picker.html). If the options miss the brief, offer reference-led alternatives.
