@@ -1,0 +1,65 @@
+{
+  "edition": "ten-owner candidate",
+  "scope": "Use each localized request in its matching dashboard. The first suggestion is the working owner. Check the remaining required crew and verify that every suggested key belongs to the candidate registry. Use synthetic text only.",
+  "cases": [
+    {
+      "scenario": "release",
+      "request": {
+        "en": "Roll back the checkout change.",
+        "ru": "Откатить изменение оплаты."
+      },
+      "expectedFirst": "stapel",
+      "requiredCrew": [
+        "iris"
+      ]
+    },
+    {
+      "scenario": "saas",
+      "request": {
+        "en": "Build a SaaS dashboard for order history.",
+        "ru": "Собрать дашборд истории заказов."
+      },
+      "expectedFirst": "tropa",
+      "requiredCrew": [
+        "stezhok",
+        "iris"
+      ]
+    },
+    {
+      "scenario": "payment",
+      "request": {
+        "en": "Repair a failed payment.",
+        "ru": "Исправить ошибку платежа."
+      },
+      "expectedFirst": "stezhok",
+      "requiredCrew": [
+        "egida",
+        "iris"
+      ]
+    },
+    {
+      "scenario": "motion",
+      "request": {
+        "en": "Repair the tab transition animation.",
+        "ru": "Исправить анимацию перехода вкладок."
+      },
+      "expectedFirst": "flippa",
+      "requiredCrew": [
+        "iris"
+      ]
+    },
+    {
+      "scenario": "general",
+      "request": {
+        "en": "Build the project described in the attached brief.",
+        "ru": "Собрать проект по приложенному заданию."
+      },
+      "expectedFirst": "aoi",
+      "requiredCrew": [
+        "tropa",
+        "stezhok",
+        "iris"
+      ]
+    }
+  ]
+}
